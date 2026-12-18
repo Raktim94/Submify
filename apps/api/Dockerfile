@@ -2,7 +2,7 @@
 # TARGETARCH is set by BuildKit (buildx); default suits native linux/amd64 builds.
 ARG TARGETARCH=amd64
 
-FROM golang:1.26-alpine AS builder
+FROM golang:1.27-alpine AS builder
 # Default when classic docker build omits BuildKit platform args (empty GOARCH breaks compile).
 ARG TARGETARCH=amd64
 # Resolved from a real git tag at publish time by docker-publish.yml (git
